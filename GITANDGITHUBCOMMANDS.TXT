@@ -1,0 +1,19 @@
+>> Configuring github in My System
+git config --global user.name"Kunal100704"
+git config --global user.email"officialyadav1784@gmail.com"
+
+>> for line colouring
+git config --global color.ui auto
+
+>> git init (for initializing empty repo in system)
+>> git remote add origin https://github.com/Kunal100704/Kunal100704.git
+
+git pull origin main
+
+>> for push
+git status
+
+git add .
+git status
+git commit -m"commit message"
+get push
